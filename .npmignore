@@ -1,0 +1,6 @@
+AGENTS.md
+.gitignore
+test/
+tests/
+*.test.js
+*.spec.js
